@@ -39,7 +39,7 @@ swift test          # runs MindSpaceCoreTests
 open Package.swift  # opens in Xcode 15+
 ```
 
-CI (`.github/workflows/build.yml`, macOS 14 with Xcode 15.4 / Swift 5.10) runs
+CI (`.github/workflows/build.yml`, macOS 15 with Xcode 16.4 / Swift 6.1) runs
 `swift build` and `swift test` fail-closed, plus the shared `security.yml` scans
 (gitleaks, Semgrep, OSV-Scanner, Trivy) from `platform-ci-workflows` v1.1.1.
 
